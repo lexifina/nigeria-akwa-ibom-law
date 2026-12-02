@@ -1,0 +1,21 @@
+{
+ "corpus": "ng/akwa-ibom/acts",
+ "path": "nigeria/akwa-ibom/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Akwa Ibom State Government",
+ "name": "Akwa Ibom State",
+ "code": "NG-AK",
+ "language": "en",
+ "coverage": "1 acts, 1 dated versions from 2025-01-27 to 2025-01-27; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2025-01-27",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Akwa Ibom State Government.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
